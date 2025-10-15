@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog"
+    android:padding="32dp"
+    android:gravity="center">
+
+    <!-- 加载动画 -->
+    <ProgressBar
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:indeterminateTint="#4CAF50"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 加载文字 -->
+    <TextView
+        android:id="@+id/tv_loading_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="正在生成图片..."
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:gravity="center" />
+
+</LinearLayout>
